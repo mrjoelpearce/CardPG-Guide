@@ -108,5 +108,4 @@ Between fights, you get a short time to catch your breath. This happens automati
 * All of your discarded, active, and ongoing cards return to hand.
 * Your equipment resets
 * You lose all buffs and conditions
-* 1 card is restored from your exile zone straight back into your hand (none, if you have no cards exiled).
 * You heal 3 health.

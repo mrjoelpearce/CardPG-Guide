@@ -24,6 +24,14 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Coerce X**  | Force one enemy to move up to X spaces toward another combatant and attack them for X damage.                                   |
 | **Muddle X**  | *Enemy ability.* X of your cards are randomly exiled from your hand.                                                            |
 | **Exhaust X** | *Enemy ability.* You must discard X cards from your hand of your choice.                                                        |
+| **Grudge X** | This attack deals X additional damage if you are below half of your maximum health. |
+| **Drain** | You heal half (rounded down) of the damage this attack deals, after armor and other defences. |
+| **Absorb** | Remove all conditions and buffs from the target, then deal 1 damage for each different type removed. Ongoing effects are not affected. |
+| **Renew** | Remove all conditions and buffs from the target, then they heal 1 for each different type removed. Ongoing effects are not affected. |
+| **Purge** | Remove all buffs from the target. |
+| **Swap X** | Swap places with an ally within X spaces that you can see. |
+| **Split** | Attack the two spaces on opposite sides of you. You choose the direction. |
+| **Fate** | This ability has several possible outcomes. A die is rolled when you play it, and only the matching outcome happens. |
 | **Ongoing**   | This card enters your ongoing effect zone                                                                                       |
 | **Expend**    | This card is exiled immediately if used for its card effect.                                                                    |
 
@@ -41,6 +49,9 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Shock X**  | Take 1 damage each time you make an attack, for up to X attacks.                                                                                             |
 | **Poison X** | You cannot heal, restore, or recover cards for X rounds. Ignore positive Luck Die outcomes. If you rest while poisoned, you only restore half of your cards. |
 | **Slow**     | Your initiative drops to last place next round.                                                                                                              |
+| **Fear** | At the start of next round, the second card you chose is discarded without effect. Your initiative is unchanged. |
+| **Disarm** | Your next card or ability that includes an attack has its base attack set to 0 and loses all of its keywords. |
+| **Pin** | Your next voluntary move is reduced to 0 spaces. Lasts until you make a movement action. |
 
 #### Buffs
 *Positive effects. Fade over time, or stripped away by a Stun effect.*
@@ -48,9 +59,12 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | Keyword         | What it does                                                                                                |
 | --------------- | ----------------------------------------------------------------------------------------------------------- |
 | **Bolster X**   | For the next X attacks against you, reduce damage by 1.                                                     |
-| **Shield X**    | The next X attacks against you are completely negated. Max 3 stacks.                                        |
+| **Shield X**    | The next X attacks against you are completely negated. Max 2 stacks.                                        |
 | **Retaliate X** | The next X times you are attacked, the attacker automatically takes 1 damage.                               |
 | **Hide**        | You cannot be targeted except by AOE effects — allies can't heal, cure, or buff you directly while hidden either. Lasts until you make an attack, target an enemy, or take damage. |
 | **Haste**       | Gain +1 space on every movement action; applied automatically when you move.                                |
 | **Bless**       | Your bad luck die results (1 and 2) have no effect on you. You are also immune to Curse, Poison and Weaken. |
 | **Boost**       | Your next attack roll gets +2. Lasts until you attack, not just one round. Stacks up to 2: each attack uses one stack. An area attack is one roll, so it boosts every target. |
+| **Feint** | The next time you are attacked, gain Shield against that attack, then immediately move 2 and attack for 2 against the attacker — but only if they are adjacent after you move. |
+| **Bounce** | The next single-target attack against you is redirected to a random nearest creature, friend or foe. |
+| **Immune X** | Block the next X negative conditions that would be applied to you. Max 3 stacks. |

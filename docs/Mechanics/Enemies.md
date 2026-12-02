@@ -1,5 +1,5 @@
 ## Minor Enemies
-Most enemies you encounter will be minor enemies. Fights with normal enemies will not normally threaten a party, but they will cost you cards, so fights with normal enemies can leave you exhausted over time.
+Most enemies you encounter will be minor enemies. Like players and bosses, every minor enemy takes 2 actions per round, and acts on the faster of the two. Fights with normal enemies will not normally threaten a party, but they will cost you cards, so fights with normal enemies can leave you exhausted over time.
 
 #### Normal Enemies
 Normal enemies typically have between 5-10 HP. When you kill a minor enemy, each party member gets 1 gold.
@@ -9,9 +9,8 @@ Elite enemies will be marked with a gold star. Elite enemies drop 2 gold on deat
 * +1 damage on all attacks
 #### Champion Enemies
 Champion enemies offer a more significant threat. They are marked with a gold crown. 
-* +6 health
-* +1 damage on all attacks
-* Take 2 actions per round
+* +8 health
+* +2 damage on all attacks
 
 ## Major Enemies
 The game also features major enemies, or bosses. Most dungeons will contain 2-3 bosses. Unlike minor enemies, bosses do not drop gold, but defeating a boss will usually trigger XP gain. As well, each boss will drop a *Trophy*, a piece of equipment that can only be used once. Trophies are powerful enough to shift the tide of a fight.
