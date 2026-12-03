@@ -39,7 +39,28 @@ The **Pierce** keyword is spent against Bolster first, and any leftover reduces 
 
 **Bolster**: for the next several attacks against you — one per remaining stack — reduce damage by 1 each. Each time you take a hit, one Bolster stack is consumed (whether or not the attack deals damage). Bolster stacks do not expire at end of round — they last until used up.
 
-**Shield** negates entire attacks. Each incoming attack consumes one Shield stack and deals 0 damage. The **Bypass** keyword ignores Shield entirely.
+**Shield** negates entire attacks. Each incoming attack consumes one Shield stack and deals 0 damage. The **Bypass** keyword ignores Shield entirely. You can hold at most 2 Shield stacks.
+
+**Direct damage** — a card that says "deal X damage" instead of "attack" — is not an attack: there is no roll and no Luck Die, and it ignores armor, Shield and Bolster entirely.
+
+### Removing and Blocking Effects
+Several keywords remove or block conditions and buffs. Each one counts every *different* type once, however many stacks of it there are, and none of them touch ongoing effects unless they say so.
+
+* **Cure** removes conditions only. **Purge** removes buffs only (all of them). **Stun** removes one ongoing effect, or one buff if there is no ongoing effect.
+* **Absorb** and **Renew** remove *both* conditions and buffs, including the target's own helpful ones. Absorb then deals 1 damage per type removed. Renew heals 1 per type removed, and removes Poison first so it never blocks the heal.
+* **Immune** blocks the next negative *condition* that would be applied to you, using up one stack. It does not block buffs, or effects such as Muddle and Exhaust. Purge, Absorb and Renew remove Immune like any other buff.
+
+### Special Keyword Rules
+* **Fear**: at the start of the next round, the second card you chose is discarded without effect. Your initiative doesn't change. Enemies lose their second action the same way.
+* **Disarm**: your next card or ability that includes an attack (a basic attack counts) has its base attack set to 0 and loses all of its keywords. The dice and any bonuses still apply, and steps that aren't attacks still happen.
+* **Pin**: your next voluntary move, including a basic move, is reduced to 0 spaces. Being pushed, pulled or coerced isn't affected. Pin lasts until you try to move.
+* **Feint**: the next time you are attacked, you gain Shield against that attack, then immediately move 2 and attack for 2 against the attacker — but only if the attacker is adjacent after your move. You keep the Shield either way. An enemy's Feint is hidden from you until it triggers.
+* **Bounce**: the next single-target attack against you is redirected to a random nearest creature — friend or foe, the attacker included. Area attacks ignore Bounce.
+* **Grudge X**: the attack deals X extra damage if you are below half of your maximum health.
+* **Drain**: you heal half (rounded down) of the damage the attack actually deals, after armor and other defences.
+* **Swap X**: you swap places with an ally within X spaces. You must be able to see them.
+* **Split**: you choose a direction, and the attack hits the two spaces on opposite sides of you (never your own).
+* **Fate**: the ability has several possible outcomes. A die is rolled when you play it — a d2 for two outcomes — and only the matching outcome happens.
 
 ### Luck Dice
 Players and enemies both have a D20 luck die, rolled along with the 4DF. 
@@ -88,6 +109,8 @@ Some cards have the **Ongoing** keyword. When you play one of these, instead of 
 Ongoing cards may apply effects at the start or end of each round, react to events like being attacked, or summon creatures that act on your behalf.
 
 You can choose to end one of your own ongoing cards whenever you want, so long as it's not during another player or enemy's action. Send it to your discard pile as normal. An enemy's **Stun** can also end one of your ongoing cards.
+
+Some ongoing cards are tied to an enemy. When you play one, you choose an enemy, and the card keeps acting on that enemy at the start of every round, however far away it goes, until the enemy dies or the effect ends. A card that lasts "for as long as the target is Poisoned" ends as soon as the Poison is gone.
 
 ### Exhaustion and Death
 Each player and enemy has a health value. Attacks will deal damage to health. If an attack would damage you without reducing your health to 0, you may spend a Fate Point to avoid it entirely: no damage, and none of its effects.
