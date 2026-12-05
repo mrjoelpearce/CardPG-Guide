@@ -39,5 +39,5 @@ Recommended Weapons: [Bow](../Weapons/Bow.md), [Cudgel](../Weapons/Cudgel.md), [
 | Card        | Level | Initiative | Ability                                                                         |
 | ----------- | ----- | ---------- | ------------------------------------------------------------------------------- |
 | Cat Pounce  | 4     | 20         | Move 3 spaces, then attack 3 and apply Bleed 2 to the target.                   |
-| Badger Form | 6     | 18         | At the start of the next three rounds, gain Haste and Heal 2.                   |
+| Badger Form | 6     | 18         | At the start of the next two rounds, gain Haste and Heal 2.                   |
 | Bear Form   | 8     | 40         | Ongoing: At the start of the next three rounds, gain Bolster 2 and Retaliate 2. |

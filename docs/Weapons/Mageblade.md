@@ -16,6 +16,6 @@ Passive: The first time each round you apply an elemental condition (Burn, Freez
 | Arcane Cleave   | 3     | 28         | Attack 2 against all targets in a CONE of 2 spaces, applying Freeze.         |
 | Lightning Blade | 3     | 35         | Attack 2 with Shock 3, then Move 2. Restore one card from your discard pile. |
 | Runic Burst     | 6     | 30         | Expend: Attack 4 with Shock 3 against all adjacent targets.                  |
-| Ethereal Form   | 6     | 45         | Ongoing: Gain Shield 2 and Haste at the start of the next 3 rounds.          |
+| Ethereal Form   | 6     | 45         | Ongoing: Gain Shield 2 and Haste at the start of the next 2 rounds.          |
 | Void Slash      | 9     | 18         | Expend: Attack 6 with Pierce 4. Apply Freeze and Shock 2 to the target.      |
 | Blade Nova      | 9     | 55         | Attack 4 against all adjacent combatants. Apply Burn to all targets hit.     |

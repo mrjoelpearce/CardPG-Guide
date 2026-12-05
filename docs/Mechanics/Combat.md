@@ -25,7 +25,7 @@ When a card step moves *you*, the game prompts you for it: your cursor becomes a
 A few things worth knowing:
 
 * **Diagonals cost 1 space**, the same as moving straight, so a "Move 3" reaches any space in the 7x7 block around you — corners included.
-* **[Haste](../Mechanics/Keywords.md) adds 1 space and [Freeze](../Mechanics/Keywords.md) subtracts 1**, automatically, every time you move. If Freeze would reduce a move to zero, that move is skipped.
+* **[Freeze](../Mechanics/Keywords.md) subtracts 1 space**, automatically, every time you move. If Freeze would reduce a move to zero, that move is skipped.
 * **The highlight is a guide, not a fence.** You can click outside it — you may have equipment or another ability granting extra movement that the game doesn't know about. Your GM is the judge.
 * **You can always decline.** Right-click, press Escape, or hit *Skip Move* if you're already where you want to be. You keep the rest of the card — skipping a move never costs you the attack that follows it.
 * **A basic move (3 spaces) works exactly the same way.**

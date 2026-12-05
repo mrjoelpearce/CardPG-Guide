@@ -5,7 +5,7 @@ Savage Leap,ancestry,beastkin,5,18,FALSE,TRUE,FALSE,,"Expend: Move 4 spaces, the
 Pack Instinct,ancestry,beastkin,5,22,FALSE,FALSE,FALSE,,"Move 3 spaces, then attack 2. Then, allies within 2 spaces may Move 2.",move:3; attack:3; move:2 +zone:2 @allies,,,,,modules/JB2A_DnD5e/Library/Generic/Creature/Claw/CreatureAttackClaw_002_004_Red_800x600.webm
 Recalibrate,ancestry,construct,1,38,FALSE,FALSE,FALSE,,"Gain Boost, then move 2 spaces.",effect +boost; move:2,,,,,
 Gear Lock,ancestry,construct,1,45,FALSE,FALSE,FALSE,,"Attack 2, applying slow.",attack:2 +slow @enemy,,,,,
-Overclock,ancestry,construct,5,30,TRUE,FALSE,FALSE,,Ongoing: gain Haste and Hoost at the start of the next 3 rounds.,effect +haste; effect +boost,startofround,effect +haste +boost @self,3,,
+Overclock,ancestry,construct,5,30,TRUE,FALSE,FALSE,,Ongoing: gain Haste and Boost at the start of the next 2 rounds.,effect +haste; effect +boost,startofround,effect +haste +boost @self,2,,
 Mechanical Arms,ancestry,construct,5,40,FALSE,FALSE,FALSE,,"Attack 3, then push the target 2 spaces.",attack:3; push:2,,,,,
 Iron Grudge,ancestry,dwarf,1,25,FALSE,FALSE,FALSE,,"Attack 2, then gain Retaliate 2.",attack:2; effect +retaliate:3,,,,,
 Bulwark,ancestry,dwarf,1,56,FALSE,FALSE,FALSE,,"Gain Bolster 2, then attack 2.",effect +shield:2; attack:2,,,,,
@@ -268,7 +268,7 @@ Holy Fury,subclass,retributor,4,32,FALSE,FALSE,FALSE,,Attack 3 and apply Burn to
 Wrath,subclass,retributor,6,22,FALSE,TRUE,FALSE,,Expend: Attack 4 with Pierce 1. Recover 1 card from your exile.,attack:4 +pierce:1; effect +recover:1,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Judgement Day,subclass,retributor,8,35,FALSE,TRUE,FALSE,,"Expend: Attack 3 and apply Burn to all enemies in a 3-space burst, then apply Blind to each. Recover 2 cards from your exile.",attack:3 +burn +blind +zone:3 @enemies; effect +recover:2,,,,,
 Cat Pounce,subclass,shapeshifter,4,20,FALSE,FALSE,FALSE,,"Move 3 spaces, then attack 3 and apply Bleed 2 to the target.",move:3; attack:3 +bleed:2,,,,,modules/JB2A_DnD5e/Library/Generic/Creature/Claw/CreatureAttackClaw_002_004_Red_800x600.webm
-Badger Form,subclass,shapeshifter,6,18,TRUE,FALSE,FALSE,,"Ongoing: At the start of the next three rounds, gain Haste and Heal 2.",,startofround,effect +haste; heal:2 @self,3,,
+Badger Form,subclass,shapeshifter,6,18,TRUE,FALSE,FALSE,,"Ongoing: At the start of the next two rounds, gain Haste and Heal 2.",,startofround,effect +haste; heal:2 @self,2,,
 Bear Form,subclass,shapeshifter,8,40,TRUE,FALSE,FALSE,,"Ongoing: At the start of the next three rounds, gain Bolster 2 and Retaliate 2.",,startofround,effect +bolster:2; effect +retaliate:2,3,,
 Dead Eye,subclass,sharpshooter,4,25,FALSE,FALSE,FALSE,,Attack 4 with Pierce 2 and Range 7,attack:4 +pierce:2 +range:5,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Ranged/Arrow01_01_Regular_White_30ft_1600x400.webm
 Rapid Fire,subclass,sharpshooter,6,30,FALSE,FALSE,TRUE,+pierce:2 +bleed:2,"Append: Add Pierce 2 and Bleed 2 to an attack from your hand this turn. Standalone: Attack 2 with Range 3, then attack 2 again with Range 3.",attack:2 +range:3; attack:2 +range:3,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Ranged/Arrow01_01_Regular_White_30ft_1600x400.webm
@@ -308,7 +308,7 @@ Surrounded,weapon,brawling,1,77,FALSE,FALSE,FALSE,,Attack 2 on all adjacent enem
 Crown Bash,weapon,brawling,3,30,FALSE,FALSE,FALSE,,Attack 3 and Stun the target.,attack:3 +stun,,,,,
 Uppercut,weapon,brawling,3,25,FALSE,TRUE,FALSE,,Expend: Attack 5 with Pierce 2.,attack:5 +pierce:2,,,,,
 Spinning Strike,weapon,brawling,6,42,FALSE,FALSE,FALSE,,Attack 3 against all adjacent targets.,attack:3 +zone:1 @targets,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/GenericWhirlwind01_01_Regular_Orange_800x600.webm
-Adrenaline Rush,weapon,brawling,6,52,TRUE,FALSE,FALSE,,"Ongoing: At the start of the next three rounds, gain Boost and Haste.",,startofround,effect +boost; effect +haste,3,,
+Adrenaline Rush,weapon,brawling,6,52,TRUE,FALSE,FALSE,,"Ongoing: At the start of the next two rounds, gain Boost and Haste.",,startofround,effect +boost; effect +haste,2,,
 Heartstopper,weapon,brawling,9,20,FALSE,TRUE,FALSE,,Expend: Inflict 6 damage on an adjacent target. Apply Stun and Bleed 3.,damage:6 +stun +bleed:3,,,,,
 Rampage,weapon,brawling,9,38,FALSE,TRUE,FALSE,,"Expend: Move 2, then Attack 4 against every adjacent enemy. Gain Retaliate 4.",move:2; attack:4 +zone:1 @enemies; effect +retaliate:4,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/GenericWhirlwind01_01_Regular_Orange_800x600.webm
 Sneak Shot,weapon,crossbow,1,18,FALSE,FALSE,FALSE,,"Attack 3 with Range 3, then gain Hide.",attack:3 +range:3; effect +hide,,,,,
@@ -386,7 +386,7 @@ Hungry Blade,weapon,mageblade,1,65,TRUE,FALSE,FALSE,,"Ongoing: At the start of e
 Arcane Cleave,weapon,mageblade,3,28,FALSE,FALSE,FALSE,,"Attack 2 against all targets in a CONE of 2 spaces, applying Freeze.",attack:2 +freeze +cone:2 @targets,,,,,
 Lightning Blade,weapon,mageblade,3,35,FALSE,FALSE,FALSE,,"Attack 2 with Shock 3, then Move 2. Restore one card from your discard pile.",attack:2 +shock:3; move:2; effect +restore:1,,,,,
 Runic Burst,weapon,mageblade,6,30,FALSE,TRUE,FALSE,,Expend: Attack 4 with Shock 3 against all adjacent targets.,attack:4 +shock:3 +zone:1 @targets,,,,,
-Ethereal Form,weapon,mageblade,6,45,TRUE,FALSE,FALSE,,Ongoing: Gain Shield 2 and Haste at the start of the next 3 rounds.,,startofround,effect +shield:2; effect +haste,3,,
+Ethereal Form,weapon,mageblade,6,45,TRUE,FALSE,FALSE,,Ongoing: Gain Shield 2 and Haste at the start of the next 2 rounds.,,startofround,effect +shield:2; effect +haste,2,,
 Void Slash,weapon,mageblade,9,18,FALSE,TRUE,FALSE,,Expend: Attack 6 with Pierce 4. Apply Freeze and Shock 2 to the target.,attack:6 +pierce:4 +freeze +shock:2,,,,,
 Blade Nova,weapon,mageblade,9,55,FALSE,FALSE,FALSE,,Attack 4 against all adjacent combatants. Apply Burn to all targets hit.,attack:4 +burn +zone:1 @targets,,,,,
 Quickstep,weapon,rapier,1,14,FALSE,FALSE,FALSE,,"Gain Haste, then Move 4 spaces.",effect +haste; move:4,,,,,
@@ -567,3 +567,16 @@ Chaos Class XI,class,chaoswizard,10,50,FALSE,FALSE,FALSE,,(Chaos Wizard placehol
 Chaos Supreme I,subclass,chaossupreme,4,50,FALSE,FALSE,FALSE,,(Chaos Wizard placeholder — rerolls into a random card on draw.),,,,,,
 Chaos Supreme II,subclass,chaossupreme,6,50,FALSE,FALSE,FALSE,,(Chaos Wizard placeholder — rerolls into a random card on draw.),,,,,,
 Chaos Supreme III,subclass,chaossupreme,8,50,FALSE,FALSE,FALSE,,(Chaos Wizard placeholder — rerolls into a random card on draw.),,,,,,
+Spear Thrust,weapon,spear,1,28,FALSE,FALSE,FALSE,,Attack 3 with Range 2.,attack:3 +range:2,,,,,
+Skewer,weapon,spear,1,32,FALSE,FALSE,FALSE,,Attack 2 with Pierce 1 against all enemies in a 2-space line.,attack:2 +pierce:1 +line:2 @enemies,,,,,
+Wide Sweep,weapon,spear,1,36,FALSE,FALSE,FALSE,,Attack 2 against all enemies in a close 120° arc.,attack:2 +arc @enemies,,,,,
+Hamstring,weapon,spear,1,38,FALSE,FALSE,FALSE,,"Attack 2 with Range 2, then attack 1 with Range 2 and apply Weaken 2.",attack:2 +range:2; attack:1 +weaken:2 +range:2,,,,,
+Lunge,weapon,spear,1,22,FALSE,FALSE,FALSE,,"Move 2 spaces, then attack 2 with Pierce 1 and Range 2.",move:2; attack:2 +pierce:1 +range:2,,,,,
+Set Spear,weapon,spear,1,40,FALSE,FALSE,FALSE,,"Gain Retaliate 2, then attack 2 with Range 2.",effect +retaliate:2; attack:2 +range:2,,,,,
+Back Step,weapon,spear,1,46,FALSE,FALSE,FALSE,,"Gain Retaliate 3, then move 1 space.",effect +retaliate:3; move:1,,,,,
+Impaling Line,weapon,spear,3,30,FALSE,FALSE,FALSE,,Attack 3 with Pierce 1 and Bleed 1 against all enemies in a 2-space line.,attack:3 +pierce:1 +bleed:1 +line:2 @enemies,,,,,
+Turning Guard,weapon,spear,3,33,FALSE,FALSE,FALSE,,"Attack 2 and apply Weaken 1 to all enemies in a close 120° arc, then gain Retaliate 2.",attack:2 +weaken:1 +arc @enemies; effect +retaliate:2,,,,,
+Spear Charge,weapon,spear,6,24,FALSE,FALSE,FALSE,,"Move 2 spaces, then attack 3 with Pierce 2 against all enemies in a 2-space line.",move:2; attack:3 +pierce:2 +line:2 @enemies,,,,,
+Triple Thrust,weapon,spear,6,36,FALSE,FALSE,FALSE,,"Attack 2 with Range 2, then attack 2 with Pierce 1 and Range 2, then attack 1 with Bleed 2 and Range 2.",attack:2 +range:2; attack:2 +pierce:1 +range:2; attack:1 +bleed:2 +range:2,,,,,
+Run Through,weapon,spear,9,20,FALSE,TRUE,FALSE,,Expend: Attack 4 with Pierce 2 and Bleed 3 against all enemies in a 2-space line.,attack:4 +pierce:2 +bleed:3 +line:2 @enemies,,,,,
+Wall of Spears,weapon,spear,9,45,FALSE,TRUE,FALSE,,"Expend: Gain Retaliate 4, then attack 3 and apply Weaken 2 to all enemies in a close 120° arc.",effect +retaliate:4; attack:3 +weaken:2 +arc @enemies,,,,,

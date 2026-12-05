@@ -32,6 +32,7 @@ Every class and every weapon grants a **passive ability** that is always active 
 - [Holy Symbol](../Weapons/Holy%20Symbol.md): At the start of each round of combat, gain Bless.
 - [Mageblade](../Weapons/Mageblade.md): The first time each round you apply an elemental condition (Burn, Freeze, or Shock) with an attack, restore 1 card from your discard.
 - [Rapier](../Weapons/Rapier.md): When an enemy's melee attack deals no damage, immediately attack 1 against them.
+- [Spear](../Weapons/Spear.md): Your attacks deal 1 additional damage to each enemy exactly 2 spaces away.
 - [Staff](../Weapons/Staff.md): Allies are immune to your AoE attacks.
 - [Sword & Shield](../Weapons/Sword%20%26%20Shield.md): The first time you attack each round, gain Bolster 1.
 - [Tome](../Weapons/Tome.md): Whenever you apply Curse to an enemy, they also take 1 damage.

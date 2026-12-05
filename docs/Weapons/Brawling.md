@@ -16,6 +16,6 @@ Passive: Your second and subsequent attacks each turn deal 1 additional damage.
 | Crown Bash        | 3     | 30         | Attack 3 and Stun the target.                                                        |
 | Uppercut          | 3     | 25         | Expend: Attack 5 with Pierce 2.                                                      |
 | Spinning Strike   | 6     | 42         | Attack 3 against all adjacent targets.                                               |
-| Adrenaline Rush   | 6     | 52         | Ongoing: At the start of the next three rounds, gain Boost and Haste.                |
+| Adrenaline Rush   | 6     | 52         | Ongoing: At the start of the next two rounds, gain Boost and Haste.                |
 | Heartstopper      | 9     | 20         | Expend: Inflict 6 damage on an adjacent target. Apply Stun and Bleed 3.              |
 | Rampage           | 9     | 38         | Expend: Move 2, then Attack 4 against every adjacent enemy. Gain Retaliate 4.        |

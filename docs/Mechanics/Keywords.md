@@ -48,7 +48,7 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Blind**    | You may only target enemies within 2 spaces, until end of round.                                                                                             |
 | **Shock X**  | Take 1 damage each time you make an attack, for up to X attacks.                                                                                             |
 | **Poison X** | You cannot heal, restore, or recover cards for X rounds. Ignore positive Luck Die outcomes. If you rest while poisoned, you only restore half of your cards. |
-| **Slow**     | Your initiative drops to last place next round.                                                                                                              |
+| **Slow**     | Your initiative drops to last place next round. Slow and Haste cancel each other out. |
 | **Fear** | At the start of next round, the second card you chose is discarded without effect. Your initiative is unchanged. |
 | **Disarm** | Your next card or ability that includes an attack has its base attack set to 0 and loses all of its keywords. |
 | **Pin** | Your next voluntary move is reduced to 0 spaces. Lasts until you make a movement action. |
@@ -62,9 +62,9 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Shield X**    | The next X attacks against you are completely negated. Max 2 stacks.                                        |
 | **Retaliate X** | The next X times you are attacked, the attacker automatically takes 1 damage.                               |
 | **Hide**        | You cannot be targeted except by AOE effects — allies can't heal, cure, or buff you directly while hidden either. Lasts until you make an attack, target an enemy, or take damage. |
-| **Haste**       | Gain +1 space on every movement action; applied automatically when you move.                                |
+| **Haste**       | Your initiative is set to 1 next round, so you act first. Slow and Haste cancel each other out. |
 | **Bless**       | Your bad luck die results (1 and 2) have no effect on you. You are also immune to Curse, Poison and Weaken. |
 | **Boost**       | Your next attack roll gets +2. Lasts until you attack, not just one round. Stacks up to 2: each attack uses one stack. An area attack is one roll, so it boosts every target. |
 | **Feint** | The next time you are attacked, gain Shield against that attack, then immediately move 2 and attack for 2 against the attacker — but only if they are adjacent after you move. |
-| **Bounce** | The next single-target attack against you is redirected to a random nearest creature, friend or foe. |
+| **Bounce** | The next single-target attack against you is redirected to a random nearest creature, friend or foe. A redirected attack ignores Bounce on its new target. |
 | **Immune X** | Block the next X negative conditions that would be applied to you. Max 3 stacks. |
