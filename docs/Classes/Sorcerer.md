@@ -18,7 +18,7 @@ Recommended Weapons: [Crossbow](../Weapons/Crossbow.md), [Staff](../Weapons/Staf
 | Piercing Blast     | 1     | 55         | Ongoing: Your basic attacks deal 1 additional damage and inflict Bleed 2                                                                                                      |
 | Shrapnel           | 1     | 65         | Your basic attacks attack in a 1 space burst. You cannot use this in conjunction with any other enhancements to your basic attacks.                                          |
 | Cataclysm          | 2     | 28         | Expend: Attack 4 against all enemies in a 2-space burst placed within Range 4, applying Burn.                                                                                 |
-| Desperate Recovery | 2     | 45         | Inflict Bleed 3 on yourself: recover 2 cards from exile.                                                                                                                      |
+| Phoenix Flame | 2 | 45 | Expend: Rekindle all of your Expended class and subclass cards. This card only returns at Camp and Town. |
 | Meteoric Ruin      | 7     | 20         | Expend: Attack 5 against all targets in a 3-space burst placed within Range 5.                                                                                                |
 | Fuel the Fire      | 7     | 50         | Attack 3 at range 4, then recover 1 card from your exile.                                                                                                                     |
 | Annihilate         | 10    | 15         | Expend: Attack 7 with Pierce 3 against one enemy.                                                                                                                             |

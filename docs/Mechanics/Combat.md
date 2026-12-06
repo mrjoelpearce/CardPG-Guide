@@ -18,6 +18,8 @@ So, a card that reads "*Move 2, then Attack 2*" is a different card than "Attack
 
 Once a card has been used, it goes to your discard pile, unless it has *Expend*.
 
+An *Expend* card used for its card effect goes to your **Expended** zone instead. Using it for a basic move or attack just discards it, which is how you get it back to use as an Expend later. Expended cards return through **Rekindle**, or by spending 1 Fate Point on that card (any time, in or out of combat), and are all returned at Camp and Town. Exile is a separate zone for cards lost to damage, resting and bad luck; Recover returns those.
+
 ### Movement
 
 When a card step moves *you*, the game prompts you for it: your cursor becomes a set of footprints, every space you can reach is highlighted on the grid, and clicking one walks your token there. The card then continues to its next step (or ends, if the move was the last one).
@@ -69,7 +71,7 @@ Players and enemies both have a D20 luck die, rolled along with the 4DF.
 
 | Roll | Effect |
 |------|--------|
-| 1 | Card is **expended** (moves to exile instead of discard) |
+| 1 | Card is **exiled** (moves to exile instead of discard) |
 | 2 | **Miss** — attack fails |
 | 3–17 | No effect |
 | 18 | Gain **Fate Point** |

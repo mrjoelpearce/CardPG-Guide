@@ -13,7 +13,9 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | ------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | **Heal X**    | Restore X health to yourself or a chosen ally.                                                                                  |
 | **Restore X** | Pull X cards from your discard pile back into your hand. You choose which ones.                                                 |
-| **Recover X** | Randomly retrieve X cards from your exile and return them to your discard pile.                                                 |
+| **Recover X** | Randomly retrieve X cards from your exile and return them to your discard pile. Cannot return Expended cards.                                                 |
+| **Rekindle X** | Choose X of your Expended cards and return them to your discard pile. Only works on yourself. |
+| **Rekindle All** | Return all of your Expended class and subclass cards to your discard pile (not weapon, background or ancestry cards). A card with Rekindle All can only return at Camp and Town. |
 | **Cure X**    | Remove X conditions from yourself or an ally. Cannot remove buffs.                                                              |
 | **Pierce X**  | This attack bypasses X points of the target's Bolster and armor — spent against Bolster first, then any leftover reduces armor. |
 | **Bypass**    | This attack ignores Shield entirely.                                                                                            |
@@ -33,7 +35,7 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Split** | Attack the two spaces on opposite sides of you. You choose the direction. |
 | **Fate** | This ability has several possible outcomes. A die is rolled when you play it, and only the matching outcome happens. |
 | **Ongoing**   | This card enters your ongoing effect zone                                                                                       |
-| **Expend**    | This card is exiled immediately if used for its card effect.                                                                    |
+| **Expend**    | This card goes to your Expended zone if used for its card effect. It only comes back through Rekindle, a Fate Point, or Camp and Town.                                                                    |
 
 #### Conditions
 *Negative effects. Wear off over time, or remove them early with Cure.*
@@ -47,7 +49,7 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Weaken X** | Deal 1 less damage with every attack you make, for X rounds.                                                                                                 |
 | **Blind**    | You may only target enemies within 2 spaces, until end of round.                                                                                             |
 | **Shock X**  | Take 1 damage each time you make an attack, for up to X attacks.                                                                                             |
-| **Poison X** | You cannot heal, restore, or recover cards for X rounds. Ignore positive Luck Die outcomes. If you rest while poisoned, you only restore half of your cards. |
+| **Poison X** | You cannot heal, restore, recover or Rekindle cards for X rounds. Ignore positive Luck Die outcomes. If you rest while poisoned, you only restore half of your cards. |
 | **Slow**     | Your initiative drops to last place next round. Slow and Haste cancel each other out. |
 | **Fear** | At the start of next round, the second card you chose is discarded without effect. Your initiative is unchanged. |
 | **Disarm** | Your next card or ability that includes an attack has its base attack set to 0 and loses all of its keywords. |
