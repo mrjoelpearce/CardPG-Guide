@@ -57,7 +57,7 @@ Several keywords remove or block conditions and buffs. Each one counts every *di
 * **Disarm**: your next card or ability that includes an attack (a basic attack counts) has its base attack set to 0 and loses all of its keywords. The dice and any bonuses still apply, and steps that aren't attacks still happen.
 * **Pin**: your next voluntary move, including a basic move, is reduced to 0 spaces. Being pushed, pulled or coerced isn't affected. Pin lasts until you try to move.
 * **Feint**: the next time you are attacked, you gain Shield against that attack, then immediately move 2 and attack for 2 against the attacker — but only if the attacker is adjacent after your move. You keep the Shield either way. An enemy's Feint is hidden from you until it triggers.
-* **Bounce**: the next single-target attack against you is redirected to a random nearest creature — friend or foe, the attacker included. Area attacks ignore Bounce.
+* **Bounce**: the next single-target attack against you is redirected to a random nearest enemy — never an ally, the attacker included. Area attacks ignore Bounce.
 * **Grudge X**: the attack deals X extra damage if you are below half of your maximum health.
 * **Drain**: you heal half (rounded down) of the damage the attack actually deals, after armor and other defences.
 * **Swap X**: you swap places with an ally within X spaces. You must be able to see them.

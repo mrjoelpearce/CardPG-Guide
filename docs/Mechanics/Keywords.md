@@ -68,5 +68,5 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Bless**       | Your bad luck die results (1 and 2) have no effect on you. You are also immune to Curse, Poison and Weaken. |
 | **Boost**       | Your next attack roll gets +2. Lasts until you attack, not just one round. Stacks up to 2: each attack uses one stack. An area attack is one roll, so it boosts every target. |
 | **Feint** | The next time you are attacked, gain Shield against that attack, then immediately move 2 and attack for 2 against the attacker — but only if they are adjacent after you move. |
-| **Bounce** | The next single-target attack against you is redirected to a random nearest creature, friend or foe. A redirected attack ignores Bounce on its new target. |
+| **Bounce** | The next single-target attack against you is redirected to a random nearest enemy, never an ally. A redirected attack ignores Bounce on its new target. |
 | **Immune X** | Block the next X negative conditions that would be applied to you. Max 3 stacks. |
