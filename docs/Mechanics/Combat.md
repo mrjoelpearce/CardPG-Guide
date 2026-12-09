@@ -41,7 +41,7 @@ The **Pierce** keyword is spent against Bolster first, and any leftover reduces 
 
 **Bolster**: for the next several attacks against you — one per remaining stack — reduce damage by 1 each. Each time you take a hit, one Bolster stack is consumed (whether or not the attack deals damage). Bolster stacks do not expire at end of round — they last until used up.
 
-**Shield** negates entire attacks. Each incoming attack consumes one Shield stack and deals 0 damage. The **Bypass** keyword ignores Shield entirely. You can hold at most 2 Shield stacks.
+**Shield** negates entire attacks. Each incoming attack consumes one Shield stack and deals 0 damage. The **Bypass** keyword ignores Shield (and Bounce) entirely. You can hold at most 2 Shield stacks.
 
 **Direct damage** — a card that says "deal X damage" instead of "attack" — is not an attack: there is no roll and no Luck Die, and it ignores armor, Shield and Bolster entirely.
 

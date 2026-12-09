@@ -7,10 +7,10 @@ Recalibrate,ancestry,construct,1,38,FALSE,FALSE,FALSE,,"Gain Boost, then move 2 
 Gear Lock,ancestry,construct,1,45,FALSE,FALSE,FALSE,,"Attack 2, applying slow.",attack:2 +slow @enemy,,,,,
 Overclock,ancestry,construct,5,30,TRUE,FALSE,FALSE,,Ongoing: gain Haste and Boost at the start of the next 2 rounds.,effect +haste; effect +boost,startofround,effect +haste +boost @self,2,,
 Mechanical Arms,ancestry,construct,5,40,FALSE,FALSE,FALSE,,"Attack 3, then push the target 2 spaces.",attack:3; push:2,,,,,
-Iron Grudge,ancestry,dwarf,1,25,FALSE,FALSE,FALSE,,"Attack 2, then gain Retaliate 2.",attack:2; effect +retaliate:3,,,,,
-Bulwark,ancestry,dwarf,1,56,FALSE,FALSE,FALSE,,"Gain Bolster 2, then attack 2.",effect +shield:2; attack:2,,,,,
-Sunder,ancestry,dwarf,5,31,FALSE,FALSE,FALSE,,"Attack 3 with Pierce 2, then gain Bolster 2.",attack:3 +pierce:2; effect +shield:2,,,,,
-Mountain Fortress,ancestry,dwarf,5,41,FALSE,FALSE,FALSE,,Gain Bolster 3 and Retaliate 3.,effect +shield:3; effect +retaliate:3,,,,,
+Iron Grudge,ancestry,dwarf,1,25,FALSE,FALSE,FALSE,,"Attack 2, then gain Retaliate 2.",attack:2; effect +retaliate:2,,,,,
+Bulwark,ancestry,dwarf,1,56,FALSE,FALSE,FALSE,,"Gain Bolster 2, then attack 2.",effect +bolster:2; attack:2,,,,,
+Sunder,ancestry,dwarf,5,31,FALSE,FALSE,FALSE,,"Attack 3 with Pierce 2, then gain Bolster 2.",attack:3 +pierce:2; effect +bolster:2,,,,,
+Mountain Fortress,ancestry,dwarf,5,41,FALSE,FALSE,FALSE,,Gain Bolster 2 and Retaliate 3.,effect +bolster:2; effect +retaliate:3,,,,,
 Faerie Flame,ancestry,fae,1,28,FALSE,FALSE,FALSE,,"Attack 2 and apply Burn to the target, then move 1 space.",attack:2 +burn; move:1,,,,,modules/JB2A_DnD5e/Library/Generic/Fire/Flame/Flames_01_Regular_Orange_200x200.webm|onTarget
 Will-o-Wisp,ancestry,fae,1,35,FALSE,FALSE,FALSE,,"Move 2 spaces, then apply Blind to one enemy.",move:2; effect +blind @enemy,,,,,
 Faerie Inferno,ancestry,fae,5,32,FALSE,FALSE,FALSE,,Attack 2 against all enemies in a 3-space burst and apply Burn to each.,attack:2 +burn +zone:3 @enemies,,,,,
@@ -29,7 +29,7 @@ Persistence,ancestry,human,5,22,FALSE,FALSE,FALSE,,"Move 2, then Attack 1, then 
 Reposition,ancestry,human,5,28,FALSE,FALSE,FALSE,,"Attack 3, then move 2 spaces.",attack:3; move:3,,,,,
 Void Touch,ancestry,outsider,1,42,FALSE,FALSE,FALSE,,"Attack 1 and apply Stun to the target, then apply Curse 2 to them.",attack:1 +stun; effect +curse:2 @enemy,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Unravel,ancestry,outsider,1,48,TRUE,FALSE,FALSE,,"Ongoing: Now and the start of your next two turns, adjacent enemies gain weaken 2 and Blind.",effect +weaken:2 @enemies; effect +blind @enemies,startofturn,effect +weaken:2 +blind +zone:1 @enemies,2,,
-Entropy,ancestry,outsider,5,45,FALSE,FALSE,FALSE,,Attack 2 and apply Curse 2 and Slow to the target.,attack:2 +curse:3 +slow @enemy,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
+Entropy,ancestry,outsider,5,45,FALSE,FALSE,FALSE,,Attack 2 and apply Curse 2 and Slow to the target.,attack:2 +curse:2 +slow @enemy,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Teleport,ancestry,outsider,5,52,FALSE,FALSE,FALSE,,Move 6.,move:6,,,,,
 Cover Story,background,criminal,1,28,FALSE,FALSE,FALSE,,"Gain Hide, then Restore 1 card from your discard.",effect +hide; effect +restore:1,,,,,
 Lawbreaker,background,criminal,1,36,FALSE,TRUE,FALSE,,"Expend: Move 3 spaces, then Rekindle 1 card.",move:3; effect +rekindle:1,,,,,
@@ -37,7 +37,7 @@ Forced March,background,exile,1,32,FALSE,FALSE,FALSE,,"Move 3 spaces, then Resto
 Beyond the Veil,background,exile,1,40,FALSE,TRUE,FALSE,,"Expend: Gain Haste, then Rekindle 1 card.",effect +haste; effect +rekindle:1,,,,,
 Harvest Swing,background,farmer,1,42,FALSE,FALSE,FALSE,,"Attack 2, then heal 2 HP on yourself.",attack:2; heal:2,,,,,
 Horn of Plenty,background,farmer,1,58,FALSE,TRUE,FALSE,,"Expend: Heal 3 HP on yourself, then Rekindle 1 card.",heal:3; effect +rekindle:1,,,,,
-Endure,background,labourer,1,65,FALSE,FALSE,FALSE,,"Gain Bolster 2, then heal 2 HP on yourself.",effect +shield:2; heal:1,,,,,
+Endure,background,labourer,1,65,FALSE,FALSE,FALSE,,"Gain Bolster 2, then heal 2 HP on yourself.",effect +bolster:2; heal:2,,,,,
 Overtime,background,labourer,1,64,FALSE,TRUE,FALSE,,"Expend: Cure 2 conditions, then Rekindle 1 card.",effect +cure:2; effect +rekindle:1,,,,,
 Risky Deal,background,merchant,1,48,FALSE,FALSE,FALSE,,"Recover 2 cards from your exile, then discard 2 cards.",effect +recover:2; discard:2,,,,,
 Petty Cash,background,merchant,1,52,FALSE,TRUE,FALSE,,"Expend: Restore 1 card from your discard, then Rekindle 1 card.",effect +restore:1; effect +rekindle:1,,,,,
@@ -86,7 +86,7 @@ Create Some Space,class,cleric,1,43,FALSE,FALSE,FALSE,,"Move 2, then Attack 1, p
 Consecrate,class,cleric,2,42,FALSE,FALSE,FALSE,,"Attack 2, then heal 2 HP on one ally with Range 4.",attack:2; heal:2 @ally,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Purify,class,cleric,2,68,FALSE,FALSE,FALSE,,"Heal 2 HP on one ally in Range 4, then clear 2 conditions from them.",heal:2 +cure:2 @ally,,,,,
 Radiance,class,cleric,7,48,FALSE,FALSE,FALSE,,"Attack 2 against all enemies in a 3-space burst in Range 5, then apply Blind to each.",attack:2 +blind +burst:3 +range:5 @enemies,,,,,
-Divine Bulwark,class,cleric,7,68,FALSE,FALSE,FALSE,,Grant one ally Shield 3 and Retaliate 2.,effect +shield:3 +retaliate:2 @ally,,,,,
+Divine Bulwark,class,cleric,7,14,FALSE,FALSE,FALSE,,Grant one ally Shield 2 and Retaliate 2.,effect +shield:2 +retaliate:2 @ally,,,,,
 Holy Judgment,class,cleric,10,54,FALSE,TRUE,FALSE,,"Expend: Attack 3 against all enemies in a 4-space burst in Range 4, inflicting stun.",attack:3 +stun +burst:4 +range:4 @enemies,,,,,
 Resurrection Light,class,cleric,10,60,FALSE,TRUE,FALSE,,"Expend: Heal 6 HP on one other ally, then they restore all cards from their discard.",heal:6 @ally; effect +restore:10 @ally,,,,,
 Skull Cracker,class,cleric,1,50,FALSE,FALSE,FALSE,,"Attack 1, dealing Stun.",attack:1 +stun,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
@@ -95,7 +95,7 @@ Blight,class,druid,1,38,FALSE,FALSE,FALSE,,Attack 2 and apply Poison 3 to an adj
 Root,class,druid,1,42,FALSE,FALSE,FALSE,,Apply Freeze and Slow to one enemy in Range 4.,effect +freeze +slow @enemy,,,,,
 Warding Totem,class,druid,1,48,TRUE,FALSE,FALSE,,"Summon a Warding Totem in an adjacent space (HP 5). At the start of each of your turns, apply Weaken 1 to each enemy within 2 spaces of the totem. Discard this card when the totem is destroyed.",,startofturn,effect +weaken:1 +burst:2 @enemies,,,
 Healing Totem,class,druid,1,55,TRUE,FALSE,FALSE,,"Summon a Healing Totem in an adjacent space (HP 5). At the start of each of your turns, heal 1 HP on each ally within 2 spaces of the totem. Track totem HP in this card's Totem HP field. Discard this card when the totem is destroyed.",,startofturn,heal:1 +burst:2 @allies,,,
-Lightning Strike,class,druid,2,25,FALSE,TRUE,FALSE,,"Attack 4 on any enemy you can see, inflicting Blind and Shock.",attack:4 +blind +shock:2,,,,,modules/JB2A_DnD5e/Library/Generic/Lightning/LightningStrike01_02_Regular_Blue_800x800.webm|onTarget
+Lightning Strike,class,druid,2,25,FALSE,TRUE,FALSE,,"Expend: Attack 4 on any enemy you can see, inflicting Blind and Shock.",attack:4 +blind +shock:2,,,,,modules/JB2A_DnD5e/Library/Generic/Lightning/LightningStrike01_02_Regular_Blue_800x800.webm|onTarget
 Cleansing Totem,class,druid,2,67,TRUE,FALSE,FALSE,,"Summon a Cleansing Totem in an adjacent space (HP 5). At the start of each of your turns, clear 1 condition from each ally within 2 spaces of the totem. Track totem HP in this card's Totem HP field. Discard this card when the totem is destroyed.",,startofturn,effect +cure:1 +burst:2 @allies,,,
 Tidal Wave,class,druid,7,38,FALSE,FALSE,FALSE,,"Attack 2 against all targets in a 4-space cone, then apply Freeze to each.",attack:2 +freeze +cone:4 @targets,,,,,
 Living Forest,class,druid,7,48,FALSE,TRUE,FALSE,,Expend: Apply Bleed 3 and Poison 2 to all enemies within 3 spaces.,effect +bleed:3 +poison:2 +zone:3 @enemies,,,,,
@@ -202,7 +202,7 @@ Parry,class,swashbuckler,1,62,FALSE,FALSE,FALSE,,Gain Shield 2 and Retaliate 2.,
 Flash Step,class,swashbuckler,2,20,FALSE,FALSE,FALSE,,"Move 3 spaces, then attack 2 with Pierce 1.",move:3; attack:2 +pierce:1,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/Rapier01_01_Regular_White_800x600.webm
 Into the Fray,class,swashbuckler,2,55,FALSE,FALSE,FALSE,,"Move 2 spaces, then pull one enemy 2 spaces toward you.",move:2; pull:2,,,,,
 Dashing Blow,class,swashbuckler,7,22,FALSE,FALSE,FALSE,,"Move 2 spaces, then attack 4.",move:2; attack:4,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/Rapier01_01_Regular_White_800x600.webm
-Iron Guard,class,swashbuckler,7,68,FALSE,FALSE,FALSE,,Gain Shield 3 and Retaliate 3.,effect +shield:3; effect +retaliate:3,,,,,
+Iron Guard,class,swashbuckler,7,68,FALSE,FALSE,FALSE,,Gain Shield 2 and Retaliate 3.,effect +shield:2; effect +retaliate:3,,,,,
 Whirlwind,class,swashbuckler,10,28,FALSE,TRUE,FALSE,,"Expend: Move 2 spaces, then attack 3 against all adjacent targets.",move:2; attack:3 +zone:1 @targets,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/GenericWhirlwind01_01_Regular_Orange_800x600.webm
 Next in Line,class,swashbuckler,10,32,TRUE,FALSE,FALSE,,"The next four times you kill an enemy, immediately make a Move 2 and Attack 2 with Pierce 2 action.",,onkill,move:2; attack:2 +pierce:2,4,,
 Cruel Taunt,class,swashbuckler,1,47,FALSE,FALSE,FALSE,,Inflict Weaken 2 on an enemy within 5 spaces.,effect +weaken:2 +range:5 @enemy,,,,,
@@ -234,9 +234,9 @@ Rampage,subclass,berserker,6,18,FALSE,FALSE,FALSE,,"Discard 1 card: Move 3 space
 Death or Glory,subclass,berserker,8,12,FALSE,TRUE,FALSE,,"Expend: Take turns trading basic attacks with an adjacent enemy. You go first. If the enemy dies, recover all cards from your exile zone.",,custom,attack:2,,,
 Quarry,subclass,bountyhunter,4,22,TRUE,FALSE,FALSE,,"Ongoing: Select an enemy. At the start of each round, gain Boost and Bolster 3. Effect ends if enemy dies or you do not attack them on your turn.",effect +boost; effect +bolster:3,startofround,effect +boost +bolster:3 @self,,,
 Icy Cage,subclass,bountyhunter,6,18,FALSE,FALSE,FALSE,,Move 2. Attack 2 and apply Freeze to the target.,move:2; attack:2 +freeze,,,,,modules/JB2A_DnD5e/Library/Generic/UI/IconSnowflake_01_Regular_Blue_200x200.webm|onTarget
-Leverage,subclass,bountyhunter,8,22,FALSE,TRUE,FALSE,,All enemies in a 4 space cone are Coerced 3.,effect +coerce:3 +cone:4 @enemies,,,,,
-Haymaker,subclass,brawler,4,28,FALSE,FALSE,FALSE,,Attack 2 and apply Stun to all targets in an arc.,attack:3 +stun +arc @targets,,,,,
-Grapple,subclass,brawler,6,35,FALSE,FALSE,FALSE,,"Attack 3 against all targets in a 3-space arc, then push each 2 spaces.",attack:2 +arc @targets; push:2 @targets,,,,,
+Leverage,subclass,bountyhunter,8,22,FALSE,TRUE,FALSE,,Expend: All enemies in a 4 space cone are Coerced 3.,effect +coerce:3 +cone:4 @enemies,,,,,
+Haymaker,subclass,brawler,4,28,FALSE,FALSE,FALSE,,Attack 2 and apply Stun to all targets in an arc.,attack:2 +stun +arc @targets,,,,,
+Grapple,subclass,brawler,6,35,FALSE,FALSE,FALSE,,"Attack 3 against all targets in a 3-space arc, then push each 2 spaces.",attack:3 +arc @targets; push:2 @targets,,,,,
 Crash Down,subclass,brawler,8,28,FALSE,TRUE,FALSE,,"Expend: Attack 4 and apply Stun to the target, then push them 3 spaces and move 3 spaces yourself.",attack:4 +stun; push:3; move:3,,,,,
 Snatch,subclass,burglar,4,73,FALSE,FALSE,FALSE,,"Restore 2 cards from your discard (your choice), then gain Hide.",effect +restore:2; effect +hide,,,,,
 Smoke Bomb,subclass,burglar,6,30,FALSE,FALSE,FALSE,,"Apply Blind to all targets within 2 spaces, then move 2 spaces.",effect +blind +zone:2 @targets; move:2,,,,,
@@ -248,7 +248,7 @@ Mark Prey,subclass,champion,4,28,TRUE,FALSE,FALSE,,Ongoing: Select one enemy you
 Decisive Strike,subclass,champion,6,22,FALSE,FALSE,FALSE,,"Move 2 spaces, then Attack 4 with Pierce 2. If this attack reduces the target to 0 HP, restore 1 card from your discard (your choice).",move:2; attack:4 +pierce:2,,,,,
 Final Challenge,subclass,champion,8,18,FALSE,TRUE,FALSE,,"Expend: Attack 5 with Pierce 3 and Bypass. Ignores Shield. If it kills the enemy, recover all cards from your exile.",attack:5 +pierce:3 +bypass,,,,,
 Advance and Retreat,subclass,duellist,4,25,FALSE,FALSE,FALSE,,"Move 2 spaces, attack 3 with Pierce 1, then move 1 space.",move:2; attack:3 +pierce:1; move:1,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/Rapier01_01_Regular_White_800x600.webm
-Riposte Mastery,subclass,duellist,6,62,FALSE,FALSE,FALSE,,Gain Retaliate 3 and Shield 2.,effect +retaliate:3; effect +shield:1,,,,,
+Riposte Mastery,subclass,duellist,6,62,FALSE,FALSE,FALSE,,Gain Retaliate 3 and Shield 2.,effect +retaliate:3; effect +shield:2,,,,,
 Perfect Form,subclass,duellist,8,28,FALSE,TRUE,FALSE,,"Expend: Attack 4 with Pierce 2, then gain Retaliate 3.",attack:4 +pierce:2; effect +retaliate:3,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/Rapier01_01_Regular_White_800x600.webm
 Ice Wall,subclass,elementalist,4,48,FALSE,FALSE,FALSE,,Apply Freeze and Slow to all targets in a 4-space line.,effect +freeze +slow +line:4 @targets,,,,,
 Firestorm,subclass,elementalist,6,35,FALSE,FALSE,FALSE,,Attack 3 and apply Burn to all targets in a 3-space burst.,attack:3 +burn +zone:3 @targets,,,,,
@@ -258,7 +258,7 @@ Crowd Pleaser,subclass,gladiator,6,35,FALSE,FALSE,FALSE,,"Attack 2 against all t
 Arena Champion,subclass,gladiator,8,28,FALSE,TRUE,FALSE,,"Expend: Attack 4 with Pierce 2 and Bleed 2, then push the target 2 spaces. Recover a card from your exile.",attack:4 +pierce:2 +bleed:2; push:2; effect +recover:1 @self,,,,,
 Blessed Strike,subclass,godtouched,4,35,FALSE,FALSE,FALSE,,"Attack 2 and apply Weaken 2 to the target, then heal 3 HP on one ally.",attack:2 +weaken:2; heal:3 @ally,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Divine Sight,subclass,godtouched,6,58,FALSE,FALSE,FALSE,,"Grant all allies Bless, then restore 1 card from one ally's discard (their choice).",effect +bless @allies; effect +restore:1 @ally,,,,,
-Divine Protector,subclass,godtouched,8,68,FALSE,TRUE,FALSE,,"Expend: Grant all allies Shield 3, then heal 4 HP on each of them.",effect +shield:3 @allies; heal:4 @allies,,,,,
+Divine Protector,subclass,godtouched,8,25,FALSE,TRUE,FALSE,,"Expend: Grant all allies Shield 2, then heal 6 HP on each of them.",effect +shield:2 @allies; heal:6 @allies,,,,,
 Evil Eye,subclass,hag,4,42,FALSE,FALSE,FALSE,,"Attack 2 and apply Curse 3 to a target in Range 4, then apply Weaken 2 to them.",attack:2 +curse:3 +weaken:2 @enemy,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Hex Aura,subclass,hag,6,55,TRUE,FALSE,FALSE,,Ongoing: At the start of each round apply Curse 1 and Weaken 1 to all enemies within 3 spaces. Ends when you discard this card voluntarily.,,startofround,effect +curse:1 +weaken:1 +zone:3 @enemies,,,
 Doom,subclass,hag,8,35,FALSE,TRUE,FALSE,,Expend: Attack 4 and apply Curse 3 to one enemy you can see.,attack:4 +curse:3,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
@@ -272,15 +272,15 @@ Soul Siphon,subclass,necromancer,4,38,FALSE,FALSE,FALSE,,"Attack 2 and apply Ble
 Corpse Rise,subclass,necromancer,6,50,TRUE,FALSE,FALSE,,"Ongoing: While active, whenever an enemy is reduced to 0 HP within 3 spaces of you, raise them as a Skeleton in their space (HP 6, Move 2, Attack 2). One Skeleton at a time.  Discard this card when the Skeleton is destroyed.",,custom,,,,
 Flesh Golem,subclass,necromancer,8,35,TRUE,TRUE,FALSE,,"Summon a Flesh Golem in an adjacent space. It has 14 health. Once per turn, it can Move 2 and Attack 3. Any damage done to you is redirected to the Golem. When the Golem dies, this card is exiled.",,custom,,,,
 Lay on Hands,subclass,paladin,4,55,FALSE,FALSE,FALSE,,"Heal 3 HP on one ally, then clear 2 conditions from them.",heal:3 @ally; effect +cure:2 @ally,,,,,
-Sacred Guard,subclass,paladin,6,62,FALSE,FALSE,FALSE,,"Grant one ally Shield 3, then attack 2.",effect +shield:3 @ally; attack:2,,,,,
-Aura of Light,subclass,paladin,8,65,FALSE,TRUE,FALSE,,"Expend: Heal 3 HP on each ally, then grant each Shield 2 and Bless.",heal:4 @allies; effect +shield:2 @allies; effect +bless @allies,,,,,
+Sacred Guard,subclass,paladin,6,62,FALSE,FALSE,FALSE,,"Grant one ally Shield 2, then attack 3.",effect +shield:2 @ally; attack:3,,,,,
+Aura of Light,subclass,paladin,8,65,FALSE,TRUE,FALSE,,"Expend: Heal 4 HP on each ally, then grant each Shield 2 and Bless.",heal:4 @allies; effect +shield:2 @allies; effect +bless @allies,,,,,
 Holy Fury,subclass,retributor,4,32,FALSE,FALSE,FALSE,,Attack 3 and apply Burn to all targets in a 3-space cone.,attack:3 +burn +cone:3 @targets,,,,,
 Wrath,subclass,retributor,6,22,FALSE,TRUE,FALSE,,Expend: Attack 4 with Pierce 1. Recover 1 card from your exile.,attack:4 +pierce:1; effect +recover:1,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Judgement Day,subclass,retributor,8,35,FALSE,TRUE,FALSE,,"Expend: Attack 3 and apply Burn to all enemies in a 3-space burst, then apply Blind to each. Recover 2 cards from your exile.",attack:3 +burn +blind +zone:3 @enemies; effect +recover:2,,,,,
 Cat Pounce,subclass,shapeshifter,4,20,FALSE,FALSE,FALSE,,"Move 3 spaces, then attack 3 and apply Bleed 2 to the target.",move:3; attack:3 +bleed:2,,,,,modules/JB2A_DnD5e/Library/Generic/Creature/Claw/CreatureAttackClaw_002_004_Red_800x600.webm
 Badger Form,subclass,shapeshifter,6,18,TRUE,FALSE,FALSE,,"Ongoing: At the start of the next two rounds, gain Haste and Heal 2.",,startofround,effect +haste; heal:2 @self,2,,
 Bear Form,subclass,shapeshifter,8,40,TRUE,FALSE,FALSE,,"Ongoing: At the start of the next three rounds, gain Bolster 2 and Retaliate 2.",,startofround,effect +bolster:2; effect +retaliate:2,3,,
-Dead Eye,subclass,sharpshooter,4,25,FALSE,FALSE,FALSE,,Attack 4 with Pierce 2 and Range 7,attack:4 +pierce:2 +range:5,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Ranged/Arrow01_01_Regular_White_30ft_1600x400.webm
+Dead Eye,subclass,sharpshooter,4,25,FALSE,FALSE,FALSE,,Attack 4 with Pierce 2 and Range 7,attack:4 +pierce:2 +range:7,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Ranged/Arrow01_01_Regular_White_30ft_1600x400.webm
 Rapid Fire,subclass,sharpshooter,6,30,FALSE,FALSE,TRUE,+pierce:2 +bleed:2,"Append: Add Pierce 2 and Bleed 2 to an attack from your hand this turn. Standalone: Attack 2 with Range 3, then attack 2 again with Range 3.",attack:2 +range:3; attack:2 +range:3,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Ranged/Arrow01_01_Regular_White_30ft_1600x400.webm
 Headshot,subclass,sharpshooter,8,20,FALSE,TRUE,FALSE,,Expend: Deal 6 damage to any target you can see.,damage:6 @target,,,,,
 Inspiring Verse,subclass,skald,4,35,TRUE,FALSE,FALSE,,"Ongoing: After each of your attacks, restore 1 card from one ally's discard pile (their choice). Ends after 3 turns.",,onattack,effect +restore:1 @ally,3,,
@@ -346,7 +346,7 @@ Skull Crack,weapon,cudgel,3,28,FALSE,FALSE,FALSE,,Attack 3 with Pierce 1 and Stu
 Concuss,weapon,cudgel,6,30,FALSE,FALSE,FALSE,,Attack 3 and apply Stun and Weaken 2 to the target.,attack:3 +stun +weaken:2,,,,,
 Shockwave,weapon,cudgel,6,35,FALSE,FALSE,FALSE,,"Attack 2 against all targets in a 2-space burst, then push each 1 space.",attack:2 +zone:2 @targets; push:1,,,,,modules/JB2A_DnD5e/Library/Generic/Explosion/Explosion_01_Orange_400x400.webm
 Mete Out Judgment,weapon,cudgel,9,25,TRUE,FALSE,FALSE,,"At the start of the next 3 rounds, gain Boost, Bless, and Retaliate 1.",attack:4 +pierce:2 +stun; push:2,startofround,effect +boost +bless +retaliate:1,,,
-Earthshatter,weapon,cudgel,9,32,FALSE,TRUE,FALSE,,"Expend: Attack 5 against all targets in a 4 space cone, then push each 2 spaces and apply Slow.",attack:5 +slow +cone:4 @targets; push:3,,,,,
+Earthshatter,weapon,cudgel,9,32,FALSE,TRUE,FALSE,,"Expend: Attack 5 against all targets in a 4 space cone, then push each 2 spaces and apply Slow.",attack:5 +slow +cone:4 @targets; push:2,,,,,
 Vanishing Step,weapon,daggers,1,18,FALSE,FALSE,FALSE,,"Move 2 spaces, attack 2, then gain Hide.",move:2; attack:2; effect +hide,,,,,
 Dash and Stab,weapon,daggers,1,20,FALSE,FALSE,FALSE,,"Move 2 spaces, then attack 3 with Pierce 2.",move:2; attack:3 +pierce:2,,,,,
 Razor Rush,weapon,daggers,1,20,FALSE,FALSE,FALSE,,"Discard 1 card: Attack 2, attack 2, then attack 1.",discard:1; attack:2; attack:2; attack:1,,,,,
@@ -388,7 +388,7 @@ World Splitter,weapon,greatsword,9,18,FALSE,TRUE,FALSE,,Expend: Attack 4 with Pi
 Maelstrom,weapon,greatsword,9,22,FALSE,TRUE,FALSE,,"Expend: Move 3 spaces, then attack 4 with Bleed 3 against all adjacent enemies",move:3; attack:4 +bleed:3 +zone:1 @enemies,,,,,modules/JB2A_DnD5e/Library/Generic/Weapon_Attacks/Melee/GenericWhirlwind01_01_Regular_Orange_800x600.webm
 Blinding Beam,weapon,mageblade,1,7,FALSE,FALSE,FALSE,,"Attack 1 with Range 5, inflicting Blind.",attack:1 +range:5 +blind,,,,,
 Blink Strike,weapon,mageblade,1,13,FALSE,FALSE,FALSE,,Discard a card. Move 4 and Attack 3 with Bypass.,discard:1; move:4; attack:3 +bypass,,,,,
-Projection,weapon,mageblade,1,26,FALSE,FALSE,FALSE,,Move 3 and gain Shield 3.,move:3; effect +shield:3,,,,,
+Projection,weapon,mageblade,1,26,FALSE,FALSE,FALSE,,Move 3 and gain Shield 2.,move:3; effect +shield:2,,,,,
 Conduit,weapon,mageblade,1,33,FALSE,FALSE,FALSE,,Move 2 and Attack 2 with Shock 2.,move:2; attack:2 +shock:2,,,,,
 Searing Blade,weapon,mageblade,1,36,FALSE,FALSE,FALSE,,Move 1 and Attack 2 with Burn.,move:1; attack:2 +burn,,,,,
 Icicle,weapon,mageblade,1,50,FALSE,FALSE,FALSE,,Attack 2 with Freeze and Pierce 1,attack:2 +freeze +pierce:1,,,,,
@@ -435,9 +435,9 @@ Retaliation,weapon,swordshield,1,90,FALSE,FALSE,FALSE,,"Attack X, where X is the
 Advance Guard,weapon,swordshield,3,35,FALSE,FALSE,FALSE,,"Move 2 spaces, then attack 2 with Pierce 1, then gain Bolster 2.",move:2; attack:2 +pierce:1; effect +bolster:2,,,,,
 Counter Stance,weapon,swordshield,3,62,TRUE,FALSE,FALSE,,"Ongoing: The next 4 times an enemy enters or exits an adjacent space, Attack 2",,custom,attack:2 @enemy,4,,
 Blade Fortress,weapon,swordshield,6,68,TRUE,FALSE,FALSE,,Ongoing: At the start of each round grant all allies within 2 spaces Shield 1. Ends when you discard this card voluntarily.,,startofround,effect +shield:1 +zone:2 @allies,,,
-Indomitable,weapon,swordshield,6,75,TRUE,FALSE,FALSE,,"The next five times you attack, gain Bolster 1 and Retaliate 1.",effect +shield:4; effect +retaliate:2,onattack,effect +bolster:1 +retaliate:1,5,,
+Indomitable,weapon,swordshield,6,75,TRUE,FALSE,FALSE,,"The next five times you attack, gain Bolster 1 and Retaliate 1.",,onattack,effect +bolster:1 +retaliate:1,5,,
 Unstoppable,weapon,swordshield,9,45,FALSE,TRUE,FALSE,,"Expend: Attack 4 with Pierce 3, then gain Retaliate 4.",attack:4 +pierce:3; effect +retaliate:4,,,,,
-Last Wall,weapon,swordshield,9,75,FALSE,TRUE,FALSE,,"Expend: Grant all allies Shield 3, then attack 4.",effect +shield:5 @allies; attack:4,,,,,
+Last Wall,weapon,swordshield,9,75,FALSE,TRUE,FALSE,,"Expend: Grant all allies Shield 2, then attack 4.",effect +shield:2 @allies; attack:4,,,,,
 Words of Waning,weapon,tome,1,32,FALSE,FALSE,FALSE,,Attack 2 against all targets in a CONE of 3 spaces. Apply Weaken 1 to each target hit.,attack:2 +weaken:1 +cone:3 @targets,,,,,
 Forbidden Verse,weapon,tome,1,42,FALSE,FALSE,FALSE,,Attack 1 against all targets in a LINE of 3 spaces. Apply Curse 1 to each target hit.,attack:1 +curse:1 +line:3 @targets,,,,,
 Hex Trap,weapon,tome,1,23,FALSE,FALSE,FALSE,,Discard 1 card: Attack for 3 and Apply Slow and Freeze to all targets in a 1-space BURST at a point within Range 3.,discard:1; attack:3 +slow +freeze +burst:1 +range:3 @targets,,,,,
@@ -456,7 +456,7 @@ Bolt,weapon,wand,1,28,FALSE,FALSE,FALSE,,Attack 3 with Range 4.,attack:3 +range:
 Twin Bolt,weapon,wand,1,30,FALSE,FALSE,FALSE,,"Attack 2 with Range 3, then attack 1 with Range 3.",attack:2 +range:3; attack:1 +range:3,,,,,
 Mystic Dart,weapon,wand,1,18,FALSE,FALSE,FALSE,,Attack 2 and apply Curse 1 with Range 3.,attack:2 +curse:1 +range:3,,,,,
 Homing Bolt,weapon,wand,1,40,FALSE,FALSE,FALSE,,Attack 3 and apply Weaken 2 with Range 6.,attack:3 +weaken:2 +range:6,,,,,
-Evasive Chant,weapon,wand,1,12,TRUE,FALSE,FALSE,,"Ongoing: The next two times you are targeted, gain Shield 1.",,targeted,effect +shield:1,3,,
+Evasive Chant,weapon,wand,1,12,TRUE,FALSE,FALSE,,"Ongoing: The next two times you are targeted, gain Shield 1.",,targeted,effect +shield:1,2,,
 Swap,weapon,wand,1,38,TRUE,FALSE,FALSE,,"The next time you are targeted, Swap places with any target with Range 3.",,targeted,redirect @target,1,,
 Chain Bolt,weapon,wand,3,26,FALSE,FALSE,FALSE,,Attack 3 and apply Shock 2 against three enemies with Range 4,attack:3 +shock:2 +range:4 @enemies,,,,,
 Mystic Volley,weapon,wand,3,30,FALSE,FALSE,FALSE,,"Attack 2 and apply Curse 2 with Range 3, then attack 1 with Range 3.",attack:2 +curse:2 +range:3; attack:1 +range:3,,,,,
@@ -488,7 +488,7 @@ Back Roll,weapon,whipblade,3,26,FALSE,FALSE,FALSE,,"Attack 3 with Pierce 1 at ra
 Swinging Arc,weapon,whipblade,3,79,FALSE,FALSE,FALSE,,Attack 2 with Bleed 2 against all targets within 2 spaces.,attack:2 +bleed:2 +zone:2 @targets,,,,,
 Bolas,weapon,whipblade,6,12,FALSE,FALSE,FALSE,,"Attack 2 with Range 3. Pull the target 2, applying Stun and Weaken 2.",attack:2 +range:3 +stun +weaken:2,,,,,modules/JB2A_DnD5e/Library/Generic/RangedSpell/01/RangedInstant01_01_Dark_Orange_30ft_1600x400.webm
 49 Lashes,weapon,whipblade,6,31,FALSE,TRUE,FALSE,,Expend: Attack 2 with range 3 and Pierce 2. Repeat this 3 more times.,attack:2 +pierce:2 +range:3; attack:2 +pierce:2 +range:3; attack:2 +pierce:2 +range:3; attack:2 +pierce:2 +range:3,,,,,modules/JB2A_DnD5e/Library/Generic/RangedSpell/01/RangedInstant01_01_Dark_Orange_30ft_1600x400.webm
-Total Mastery,weapon,whipblade,9,28,TRUE,FALSE,FALSE,,Ongoing: Gain Retaliate 4 and Shield 4. The next 4 enemies that attack you gain Bleed 2.,effect +retaliate:4; effect +shield:4,attacked,effect +bleed:2 @enemy,4,,
+Total Mastery,weapon,whipblade,9,28,TRUE,FALSE,FALSE,,Ongoing: Gain Retaliate 4 and Shield 2. The next 4 enemies that attack you gain Bleed 2.,effect +retaliate:4; effect +shield:2,attacked,effect +bleed:2 @enemy,4,,
 Razor Wire,weapon,whipblade,6,45,TRUE,FALSE,FALSE,,"Ongoing: Whenever an enemy enters an adjacent space, you may inflict Bleed 3 and move 2. Discard this after three uses.",,custom,effect +bleed:3 @enemy; move:2,3,,
 Psychic Lance,class,psychic,1,35,FALSE,FALSE,FALSE,,"Deal 1 direct damage to a target at Range 4, dealing stun.",damage:1 +stun +range:4,,,,,
 Mind Shackle,class,psychic,1,13,FALSE,FALSE,FALSE,,Coerce 1: force all enemies in a 3 space cone to move up to 1 space and attack another combatant for 1 damage.,effect +coerce:1 +cone:3 @enemies,,,,,
@@ -509,13 +509,13 @@ Ruinous Wave,class,sorcerer,1,26,FALSE,TRUE,FALSE,,"Expend: Move 5 spaces in a s
 Stunning Blast,class,sorcerer,1,50,TRUE,FALSE,FALSE,,Your basic attacks gain Stun and Curse 1.,,custom,effect +stun +curse:1 @enemy,,,
 Piercing Blast,class,sorcerer,1,55,TRUE,FALSE,FALSE,,Ongoing: Your basic attacks deal 1 additional damage and inflict Bleed 2,,onbasicattack,damage:1 +bleed:2 @enemy,,,
 Cataclysm,class,sorcerer,2,28,FALSE,TRUE,FALSE,,"Expend: Attack 4 against all enemies in a 2-space burst placed within Range 4, applying Burn.",attack:4 +burn +burst:2 +range:4 @enemies,,,,,
-Phoenix Flame,class,sorcerer,2,45,FALSE,TRUE,FALSE,,"Expend: Rekindle all of your Expended class and subclass cards. This card only returns at Camp and Town.",effect +rekindleall,,,,,
+Phoenix Flame,class,sorcerer,2,45,FALSE,TRUE,FALSE,,Expend: Rekindle all of your Expended class and subclass cards. This card only returns at Camp and Town.,effect +rekindleall,,,,,
 Meteoric Ruin,class,sorcerer,7,20,FALSE,TRUE,FALSE,,Expend: Attack 5 against all targets in a 3-space burst placed within Range 5.,attack:5 +burst:3 +range:5 @enemies,,,,,
 Fuel the Fire,class,sorcerer,7,50,FALSE,FALSE,FALSE,,"Attack 3 at range 4, then recover 1 card from your exile.",attack:3 +range:4; effect +recover:1,,,,,
 Annihilate,class,sorcerer,10,15,FALSE,TRUE,FALSE,,Expend: Attack 7 with Pierce 3 against one enemy.,attack:7 +pierce:3,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
-Rebirth,class,sorcerer,10,55,TRUE,TRUE,FALSE,,"Inflict Shock 3 on yourself. As long as Rebirth is in your ongoing pile, if you would die or flee, Recover 6 cards instead. Exile this card when it leaves your ongoing zone.",,custom,effect +recover:6 @self,1,,
+Rebirth,class,sorcerer,10,55,TRUE,TRUE,FALSE,,"Inflict Shock 2 on yourself. As long as Rebirth is in your ongoing pile, if you would die or flee, Recover 6 cards instead. Exile this card when it leaves your ongoing zone.",effect +shock:2 @self,custom,effect +recover:6 @self,1,,
 Shrapnel,class,sorcerer,1,65,TRUE,FALSE,FALSE,,Your basic attacks attack in a 1 space burst. You cannot use this in conjunction with any other enhancements to your basic attacks.,,custom,attack:2 +burst:1 +range:5 @targets,,,
-Rending Touch,class,sorcerer,1,27,FALSE,TRUE,FALSE,,Attack 5 against an adjacent target. Inflict Poison 2 on yourself.,attack:5; effect +poison:2 @self,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
+Rending Touch,class,sorcerer,1,27,FALSE,TRUE,FALSE,,Expend: Attack 5 against an adjacent target. Inflict Poison 2 on yourself.,attack:5; effect +poison:2 @self,,,,,modules/JB2A_DnD5e/Library/Generic/Unarmed_Attacks/Unarmed_Strike/UnarmedStrike_01_Regular_Blue_Magical01_800x600.webm
 Bind Lesser Spirit,class,summoner,1,40,TRUE,FALSE,FALSE,,"Summon a Lesser Spirit in an adjacent space with 6 HP. At the start of each of your turns, it moves up to 3 spaces and attacks one adjacent enemy for 1, applying Slow. Discard this card when the Spirit is destroyed.",,custom,,,,
 Bind Imp,class,summoner,1,48,TRUE,FALSE,FALSE,,"Summon an Imp in an adjacent space with 5 HP. During each of your turns, the imp can move up to 2 spaces and attacks for 1 with Range 4. Discard this card when the Imp is destroyed.",,custom,,,,
 Bolster the Bound,class,summoner,1,52,FALSE,FALSE,FALSE,,One creature you have summoned gains Bolster 2.,effect +bolster:2 @ally,,,,,
@@ -526,7 +526,7 @@ Spiked Summons,class,summoner,2,50,FALSE,FALSE,FALSE,,All creatures you have sum
 Summon Guardian,class,summoner,7,40,TRUE,FALSE,FALSE,,"Summon a Guardian in an adjacent space (HP 10). On each of your turns, it can Move 3 and Attack 2, then Grant Shield 1 to an ally within 3 spaces. Discard this card when the Guardian is destroyed.",,custom,,,,
 Command,class,summoner,7,55,FALSE,FALSE,FALSE,,One of your summons makes an Attack 4 on an adjacent enemy.,attack:4 @enemy,,,,,modules/JB2A_DnD5e/Library/Generic/Creature/Claw/CreatureAttackClaw_002_004_Red_800x600.webm
 Bind a Colossus,class,summoner,10,20,TRUE,TRUE,FALSE,,"Expend: Summon a Bound Colossus in an adjacent space (HP 15). At the start of each of your turns, it moves 2 spaces and attacks for 3 in an arc. Exile this card when the Colossus is destroyed.",,startofturn,,,,
-Rally the Bound,class,summoner,10,60,FALSE,TRUE,FALSE,,Heal all of your summons to full health and give them Shield 3.,heal:15 +shield:3 @allies,,,,,
+Rally the Bound,class,summoner,10,60,FALSE,TRUE,FALSE,,Expend: Heal all of your summons to full health and give them Shield 2.,heal:15 +shield:2 @allies,,,,,
 Bind a Healing Wisp,class,summoner,1,41,TRUE,FALSE,FALSE,,"Summon a Healing Wisp in an adjacent space (HP 5). At the start of your turn, the wisp moves up to 3 spaces and heals an adjacent ally for 2, Curing 1 condition. Discard this card when the Wisp is destroyed",,startofturn,,,,
 Split Command,class,summoner,1,87,FALSE,FALSE,FALSE,,Up to two of your summons can Move 1 and Attack 1.,attack:1; attack:1,,,,,modules/JB2A_DnD5e/Library/Generic/Creature/Claw/CreatureAttackClaw_002_004_Red_800x600.webm
 Twist the Knife,subclass,manipulator,4,40,FALSE,FALSE,FALSE,,"Give an enemy boost, then Coerce 2.",effect +boost @enemy; effect +coerce:2 @enemy,,,,,
@@ -545,7 +545,7 @@ Bind a Fiend,subclass,demonologist,4,38,TRUE,FALSE,FALSE,,"Summon a Lesser Fiend
 Lamb to the Slaughter,subclass,demonologist,6,50,FALSE,FALSE,FALSE,,"Cause one of your summons to explode, dealing 3 damage in a 2 space burst.",damage:3 +burst:2 @targets,,,,,
 Greater Fiend,subclass,demonologist,8,22,TRUE,TRUE,FALSE,,"Expend: Summon a Greater Fiend in an adjacent space (HP 16). At the start of each of your turns, it moves 3 spaces and attacks for 4 in an arc. If the Greater Fiend rolls a 1 or 2 on the luck die, it becomes hostile to the party. Exile this card when the Fiend is destroyed.",,startofturn,,,,
 Bind Spark Elemental,subclass,primal,4,40,TRUE,FALSE,FALSE,,"Summon a Spark Elemental in an adjacent space (HP 8). During each of your turns, the Spark Elemental can move up to 3 spaces, then inflicts 1 damage and Shock 2 on all enemies within 2 spaces.",,custom,damage:1 +shock:2 +burst:2 @enemies,,,
-Bind Frost Elemental,subclass,primal,6,50,TRUE,FALSE,FALSE,,"Summon a Frost Elemental in an adjacent space (HP 10). During each of your turns, It can move up to 2 spaces, and attacks for 2 in a 3 space cone, inflicting Freeze.",,startofturn,effect +slow +zone:2 @enemies,,,
+Bind Frost Elemental,subclass,primal,6,50,TRUE,FALSE,FALSE,,"Summon a Frost Elemental in an adjacent space (HP 10). During each of your turns, It can move up to 2 spaces, and attacks for 2 in a 3 space cone, inflicting Freeze.",,startofturn,,,,
 Storm Titan,subclass,primal,8,20,TRUE,TRUE,FALSE,,"Expend: Combine your Spark Elemental and Frost Elemental into a Storm Titan (16 HP). On each of your turns, it can move up to 2 space and attacks for 3 in a 3 space cone, inflicting Freeze, Stun and Shock 1.",,startofturn,,,,
 Fire Shower,subclass,pyromancer,4,35,FALSE,FALSE,FALSE,,"Attack 2 against all enemies in a 3-space burst placed within Range 4, applying Burn.",attack:2 +burn +burst:3 +range:4 @enemies,,,,,
 Firestorm,subclass,pyromancer,6,25,FALSE,TRUE,FALSE,,"Expend: Attack 3 against all enemies within 3 spaces, applying Burn.",attack:3 +burn +zone:3 @enemies,,,,,
@@ -592,7 +592,7 @@ Grand Finale,weapon,lute,9,50,FALSE,TRUE,FALSE,,"Expend: Attack 2 against all en
 Draw the Blade,weapon,cane,1,26,FALSE,FALSE,FALSE,,Attack 3.,attack:3,,,,,
 Spit Dart,weapon,cane,1,34,FALSE,FALSE,FALSE,,Deal 1 damage and apply Poison 2 to an enemy within Range 4. Gain Hide.,damage:1 +poison:2 +range:4; effect +hide @self,,,,,
 Barbed Dart,weapon,cane,1,36,FALSE,FALSE,FALSE,,Deal 2 damage and apply Bleed 1 to an enemy within Range 4.,damage:2 +bleed:1 +range:4,,,,,
-Dart Volley,weapon,cane,1,44,FALSE,FALSE,FALSE,,Deal 1 damage and apply Poison 1 to all enemies in a CONE of 3 spaces.,damage:1 +poison:2 +cone:3 @enemies,,,,,
+Dart Volley,weapon,cane,1,44,FALSE,FALSE,FALSE,,Deal 1 damage and apply Poison 2 to all enemies in a CONE of 3 spaces.,damage:1 +poison:2 +cone:3 @enemies,,,,,
 Cane Twirl,weapon,cane,1,30,FALSE,FALSE,FALSE,,Attack 2 against all adjacent enemies.,attack:2 +zone:1 @enemies,,,,,
 Bait and Switch,weapon,cane,1,30,FALSE,FALSE,FALSE,,"Gain Feint, then move 2 spaces.",effect +feint; move:2,,,,,
 Sleepy Dart,weapon,cane,1,40,TRUE,FALSE,FALSE,,Ongoing: Apply Slow to an enemy within Range 4 now and at the start of the next 2 rounds.,effect +slow @enemy,targetstartofround,effect +slow @enemy,2,,
