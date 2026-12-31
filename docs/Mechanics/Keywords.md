@@ -16,7 +16,7 @@ If an ability has a Keyword, that keyword is activated on any hit, even if an at
 | **Recover X** | Randomly retrieve X cards from your exile and return them to your discard pile. Cannot return Expended cards.                                                 |
 | **Rekindle X** | Choose X of your Expended cards and return them to your discard pile. Only works on yourself. |
 | **Rekindle All** | Return all of your Expended class and subclass cards to your discard pile (not weapon, background or ancestry cards). A card with Rekindle All can only return at Camp and Town. |
-| **Cure X**    | Remove X conditions from yourself or an ally. Cannot remove buffs.                                                              |
+| **Cure X**    | Remove X conditions from yourself or an ally, every stack of each. Cannot remove buffs.                                       |
 | **Pierce X**  | This attack bypasses X points of the target's Bolster and armor — spent against Bolster first, then any leftover reduces armor. |
 | **Bypass**    | This attack ignores Shield and Bounce entirely.                                                                                |
 | **Range X**   | This attack can reach targets up to X spaces away.                                                                              |

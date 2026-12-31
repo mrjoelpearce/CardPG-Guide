@@ -48,7 +48,7 @@ The **Pierce** keyword is spent against Bolster first, and any leftover reduces 
 ### Removing and Blocking Effects
 Several keywords remove or block conditions and buffs. Each one counts every *different* type once, however many stacks of it there are, and none of them touch ongoing effects unless they say so.
 
-* **Cure** removes conditions only. **Purge** removes buffs only (all of them). **Stun** removes one ongoing effect, or one buff if there is no ongoing effect.
+* **Cure** removes conditions only, every stack of each one it picks. **Purge** removes buffs only (all of them). **Stun** removes one ongoing effect, or one buff if there is no ongoing effect.
 * **Absorb** and **Renew** remove *both* conditions and buffs, including the target's own helpful ones. Absorb then deals 1 damage per type removed. Renew heals 1 per type removed, and removes Poison first so it never blocks the heal.
 * **Immune** blocks the next negative *condition* that would be applied to you, using up one stack. It does not block buffs, or effects such as Muddle and Exhaust. Purge, Absorb and Renew remove Immune like any other buff.
 
